@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Edit Book</title>
+</head>
+<body>
+
+<h1>Edit Book</h1>
+
+<form action="/update" method="POST">
+
+  <input type="hidden" name="id" value="<%= books.id %>">
+
+  <label>Title</label>
+  <input
+    type="text"
+    name="title"
+    value="<%= books.title %>"
+  >
+
+  <br><br>
+
+  <label>Author</label>
+  <input
+    type="text"
+    name="author"
+    value="<%= books.author %>"
+  >
+
+  <br><br>
+
+  <label>ISBN</label>
+  <input
+    type="text"
+    name="isbn"
+    value="<%= books.isbn %>"
+  >
+
+  <br><br>
+
+  <label>Rating</label>
+  <input
+    type="number"
+    name="rating"
+    value="<%= books.rating %>"
+  >
+
+  <br><br>
+
+  <label>Review</label>
+  <textarea name="review"><%= books.review %></textarea>
+
+  <br><br>
+
+  <button type="submit">
+    Update Book
+  </button>
+
+</form>
+
+</body>
+</html>
